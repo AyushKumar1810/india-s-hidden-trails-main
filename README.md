@@ -141,6 +141,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 **Project Maintainer:** Ayush Kumar  
 **Email:** ayushsri1810@gmail.com  
-**Project Link:** [https://github.com/AyushKumar1810/india-hidden-gems](https://github.com/AyushKumar1810/india-hidden-gems)
+**Project Link:** https://github.com/AyushKumar1810/india-s-hidden-trails-main/tree/master
 
 
